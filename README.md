@@ -11,7 +11,8 @@ do protótipo à versão publicada.
 ## Sobre mim
 
 - 🎮 Desenvolvo jogos e ferramentas web voltadas para jogadores
-- 🛠️ Atualmente trabalhando no **VOIDBORNE**, projeto colaborativo de jogo em desenvolvimento
+- 🛠️ Atualmente trabalhando no **Kage no Rekai**, meu jogo de ação com parry, dash e chefes
+- 🤝 Também colaboro no **VOIDBORNE**, projeto de jogo em equipe
 - 💻 Stack principal: JavaScript, TypeScript, Vite, HTML e CSS
 - 🌱 Sempre aprendendo novas ferramentas e técnicas de desenvolvimento de jogos
 
@@ -26,6 +27,15 @@ do protótipo à versão publicada.
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
 ## Projetos em destaque
+
+### 🥷 [Kage no Rekai](https://github.com/PretoZuim/KageNoReikai)
+
+Jogo de ação em desenvolvimento em que o combate gira em torno do parry —
+aparar no momento certo atordoa os inimigos — com dash, exploração, chefes e
+evolução nas pedras de descanso.
+
+**Build atual:** v0.11.1 (Windows) disponível na
+[página de Releases](https://github.com/PretoZuim/KageNoReikai/releases).
 
 ### 🎮 [MHW Build Planner](https://github.com/PretoZuim/mh)
 
