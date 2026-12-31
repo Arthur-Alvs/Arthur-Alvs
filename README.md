@@ -10,7 +10,7 @@ do protótipo à versão publicada.
 
 ## Sobre mim
 
-- 🎮 Desenvolvo jogos e ferramentas web voltadas para jogadores
+- 🎮 Desenvolvo jogos com foco em combate, exploração e narrativa
 - 🛠️ Atualmente trabalhando no **Kage no Rekai**, meu jogo de ação com parry, dash e chefes
 - 💻 Stack: Godot · JavaScript · TypeScript · Vite · HTML/CSS
 - 🌱 Sempre aprendendo novas ferramentas e técnicas de desenvolvimento de jogos
