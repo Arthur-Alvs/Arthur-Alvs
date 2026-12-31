@@ -28,10 +28,10 @@ do protótipo à versão publicada.
 
 ## Projeto em destaque
 
-### 🥷 [Kage no Rekai](https://github.com/PretoZuim/KageNoReikai)
+### 🥷 [Kage no Rekai](https://github.com/Arthur-Alvs/KageNoReikai)
 
-<a href="https://github.com/PretoZuim/KageNoReikai">
-  <img src="https://raw.githubusercontent.com/PretoZuim/KageNoReikai/main/screenshots/titulo.jpg" alt="Kage no Rekai — personagem diante do portão torii ao pôr do sol" width="100%">
+<a href="https://github.com/Arthur-Alvs/KageNoReikai">
+  <img src="https://raw.githubusercontent.com/Arthur-Alvs/KageNoReikai/main/screenshots/titulo.jpg" alt="Kage no Rekai — personagem diante do portão torii ao pôr do sol" width="100%">
 </a>
 
 Jogo de ação em desenvolvimento em que o combate gira em torno do parry —
@@ -39,13 +39,13 @@ aparar no momento certo atordoa os inimigos — com dash, exploração, chefes e
 evolução nas pedras de descanso.
 
 **Build atual:** v0.11.1 (Windows) disponível na
-[página de Releases](https://github.com/PretoZuim/KageNoReikai/releases).
+[página de Releases](https://github.com/Arthur-Alvs/KageNoReikai/releases).
 
 ## Estatísticas no GitHub
 
-![Estatísticas](https://github-readme-stats.vercel.app/api?username=PretoZuim&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true)
+![Estatísticas](https://github-readme-stats.vercel.app/api?username=Arthur-Alvs&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true)
 
-![Linguagens mais usadas](https://github-readme-stats.vercel.app/api/top-langs/?username=PretoZuim&layout=compact&theme=tokyonight&hide_border=true)
+![Linguagens mais usadas](https://github-readme-stats.vercel.app/api/top-langs/?username=Arthur-Alvs&layout=compact&theme=tokyonight&hide_border=true)
 
 ---
 
